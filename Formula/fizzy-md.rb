@@ -5,21 +5,21 @@
 class FizzyMd < Formula
   desc "Transparent Markdown→HTML wrapper for Fizzy CLI"
   homepage "https://github.com/zainfathoni/fizzy-md"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/zainfathoni/fizzy-md/releases/download/v0.1.4/fizzy-md_0.1.4_Darwin_x86_64.tar.gz"
-      sha256 "fb74a0ffbd8556ed9cc272a7f1517d2b915beb8eb31668398224c14ea58101d3"
+      url "https://github.com/zainfathoni/fizzy-md/releases/download/v0.1.5/fizzy-md_0.1.5_Darwin_x86_64.tar.gz"
+      sha256 "7c8fef4ffb2eb80e45f1886e4f7518e2ba166afce68d8b2c3794ca440b49eba7"
 
       def install
         bin.install "fizzy-md"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/zainfathoni/fizzy-md/releases/download/v0.1.4/fizzy-md_0.1.4_Darwin_arm64.tar.gz"
-      sha256 "bb7c324b10297d9568980c5fcaa0d99aba6d90d1789b0da6c6b7085ce76440e2"
+      url "https://github.com/zainfathoni/fizzy-md/releases/download/v0.1.5/fizzy-md_0.1.5_Darwin_arm64.tar.gz"
+      sha256 "c7091ef9c7bf475356e8697a3339b6501c8b159abbd18cab2df0a7d3a8ae36c6"
 
       def install
         bin.install "fizzy-md"
@@ -29,15 +29,15 @@ class FizzyMd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zainfathoni/fizzy-md/releases/download/v0.1.4/fizzy-md_0.1.4_Linux_x86_64.tar.gz"
-      sha256 "8c1e0b8ceb779c61a1bd73fa467b901a371ab894a49f22e1ab201f894f4013e5"
+      url "https://github.com/zainfathoni/fizzy-md/releases/download/v0.1.5/fizzy-md_0.1.5_Linux_x86_64.tar.gz"
+      sha256 "50cef6e64aebbe5b4df3e92bd46c71d8e0292f19bdbfc2fe803bd5da7ad952f4"
       def install
         bin.install "fizzy-md"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zainfathoni/fizzy-md/releases/download/v0.1.4/fizzy-md_0.1.4_Linux_arm64.tar.gz"
-      sha256 "aecfd2d28c28bd435a30ae7fcf515da89b5ce84aa20e4a2e4b59d115623ed328"
+      url "https://github.com/zainfathoni/fizzy-md/releases/download/v0.1.5/fizzy-md_0.1.5_Linux_arm64.tar.gz"
+      sha256 "913d22cf29e418e7b98606e9c677082ec7f7bafdc5509de79cebe9891ee76f0f"
       def install
         bin.install "fizzy-md"
       end
